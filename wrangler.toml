@@ -1,0 +1,12 @@
+name = "reconeasy-worker"
+main = "index.js"
+compatibility_date = "2024-01-01"
+workers_dev = true
+
+[vars]
+ALLOWED_ORIGIN = "https://sibusiso-mkhize.github.io"
+GOOGLE_CLIENT_ID = "419380799116-k9dnh5p4i66r1kulqdjirj6uh3ojenrv.apps.googleusercontent.com"
+
+# Set these as secrets in Cloudflare, never in this file:
+#   ANTHROPIC_API_KEY
+#   ALLOWED_EMAILS   (comma-separated Gmail addresses)
